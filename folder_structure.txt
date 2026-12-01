@@ -1,0 +1,145 @@
+Hindu-Mantra-Sangrah (app module)
+├── release
+│   └── app-release.aab
+├── src
+│   ├── androidTest
+│   │   └── java
+│   │       └── com
+│   │           └── hindumantras
+│   │               └── sangrah
+│   │                   └── ExampleInstrumentedTest.kt
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── hindumantras
+│   │   │           └── sangrah
+│   │   │               ├── AboutActivity.kt
+│   │   │               ├── AdConfig.kt
+│   │   │               ├── AdManager.kt
+│   │   │               ├── BrowseCategoryActivity.kt
+│   │   │               ├── BrowseOption.kt
+│   │   │               ├── CategoryAdapter.kt
+│   │   │               ├── CategoryItem.kt
+│   │   │               ├── DailyMantra.kt
+│   │   │               ├── FavoritesActivity.kt
+│   │   │               ├── FavoritesManager.kt
+│   │   │               ├── MainActivity.kt
+│   │   │               ├── Mantra.kt
+│   │   │               ├── MantraAdapter.kt
+│   │   │               ├── MantraCategory.kt
+│   │   │               ├── MantraDatabase.kt
+│   │   │               ├── MantraDetailActivity.kt
+│   │   │               ├── MantraListActivity.kt
+│   │   │               ├── SearchActivity.kt
+│   │   │               ├── SettingsActivity.kt
+│   │   │               ├── SimpleCategoryAdapter.kt
+│   │   │               ├── SplashActivity.kt
+│   │   │               └── UiAnimations.kt
+│   │   ├── res
+│   │   │   ├── color
+│   │   │   │   └── bottom_nav_color.xml
+│   │   │   ├── drawable
+│   │   │   │   ├── badge_bg.xml
+│   │   │   │   ├── bg_icon_badge.xml
+│   │   │   │   ├── bg_motd_card.xml
+│   │   │   │   ├── category_gradient.xml
+│   │   │   │   ├── deity_card_bg.xml
+│   │   │   │   ├── ic_arrow_forward.xml
+│   │   │   │   ├── ic_browse_deity.xml
+│   │   │   │   ├── ic_browse_occasion.xml
+│   │   │   │   ├── ic_browse_purpose.xml
+│   │   │   │   ├── ic_browse_type.xml
+│   │   │   │   ├── ic_favorite_border.xml
+│   │   │   │   ├── ic_favorite_filled.xml
+│   │   │   │   ├── ic_favorites.xml
+│   │   │   │   ├── ic_home.xml
+│   │   │   │   ├── ic_info.xml
+│   │   │   │   ├── ic_launcher_background.xml
+│   │   │   │   ├── ic_launcher_foreground.xml
+│   │   │   │   ├── ic_search.xml
+│   │   │   │   ├── icon_circle_bg.xml
+│   │   │   │   ├── occasion_card_bg.xml
+│   │   │   │   ├── purpose_card_bg.xml
+│   │   │   │   ├── round_button_bg.xml
+│   │   │   │   ├── splash_gradient.xml
+│   │   │   │   ├── splash_ring.xml
+│   │   │   │   ├── toggle_button_bg.xml
+│   │   │   │   ├── toggle_selected.xml
+│   │   │   │   ├── toggle_unselected.xml
+│   │   │   │   ├── top_bar_gradient.xml
+│   │   │   │   └── type_card_bg.xml
+│   │   │   ├── layout
+│   │   │   │   ├── activity_about.xml
+│   │   │   │   ├── activity_browse_category.xml
+│   │   │   │   ├── activity_category_list.xml
+│   │   │   │   ├── activity_favorites.xml
+│   │   │   │   ├── activity_main.xml
+│   │   │   │   ├── activity_mantra_detail.xml
+│   │   │   │   ├── activity_mantra_list.xml
+│   │   │   │   ├── activity_search.xml
+│   │   │   │   ├── activity_settings.xml
+│   │   │   │   ├── activity_splash.xml
+│   │   │   │   ├── item_browse_option.xml
+│   │   │   │   ├── item_category.xml
+│   │   │   │   ├── item_mantra.xml
+│   │   │   │   └── item_simple_category.xml
+│   │   │   ├── menu
+│   │   │   │   ├── bottom_nav_menu.xml
+│   │   │   │   └── menu_mantra_detail.xml
+│   │   │   ├── mipmap-anydpi-v26
+│   │   │   │   ├── ic_launcher.xml
+│   │   │   │   └── ic_launcher_round.xml
+│   │   │   ├── mipmap-hdpi
+│   │   │   │   ├── ic_launcher.webp
+│   │   │   │   ├── ic_launcher_foreground.webp
+│   │   │   │   └── ic_launcher_round.webp
+│   │   │   ├── mipmap-mdpi
+│   │   │   │   ├── ic_launcher.webp
+│   │   │   │   ├── ic_launcher_foreground.webp
+│   │   │   │   └── ic_launcher_round.webp
+│   │   │   ├── mipmap-xhdpi
+│   │   │   │   ├── ic_launcher.webp
+│   │   │   │   ├── ic_launcher_foreground.webp
+│   │   │   │   └── ic_launcher_round.webp
+│   │   │   ├── mipmap-xxhdpi
+│   │   │   │   ├── ic_launcher.webp
+│   │   │   │   ├── ic_launcher_foreground.webp
+│   │   │   │   └── ic_launcher_round.webp
+│   │   │   ├── mipmap-xxxhdpi
+│   │   │   │   ├── ic_launcher.webp
+│   │   │   │   ├── ic_launcher_foreground.webp
+│   │   │   │   └── ic_launcher_round.webp
+│   │   │   ├── values
+│   │   │   │   ├── bools.xml
+│   │   │   │   ├── colors.xml
+│   │   │   │   ├── strings.xml
+│   │   │   │   └── themes.xml
+│   │   │   ├── values-night
+│   │   │   │   ├── bools.xml
+│   │   │   │   └── colors.xml
+│   │   │   └── xml
+│   │   │       ├── backup_rules.xml
+│   │   │       └── data_extraction_rules.xml
+│   │   ├── AndroidManifest.xml
+│   │   └── ic_launcher-playstore.png
+│   └── test
+│       └── java
+│           └── com
+│               └── hindumantras
+│                   └── sangrah
+│                       └── ExampleUnitTest.kt
+├── text files
+│   ├── Banner.png
+│   ├── Details.docx
+│   ├── Screenshot 2026-01-15 133433.png
+│   ├── Screenshot 2026-01-15 133530.png
+│   ├── Screenshot 2026-01-15 133620.png
+│   ├── Screenshot 2026-01-15 133658.png
+│   ├── Sidekick Chat_2026-01-12-15_54_32_UTC (1).png
+│   └── ~$etails.docx
+├── .gitignore
+├── build.gradle.kts
+├── CHANGELOG.md
+├── folder_structure.txt
+├── proguard-rules.pro
+└── README.md
